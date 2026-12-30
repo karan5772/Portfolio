@@ -97,10 +97,10 @@ export const masterclass = {
 
   // Portfolio projects that show the instructor builds with AI in education
   relevantWork: [
-    { title: 'MyTute AI', text: 'An AI tutor that answers questions from your own PDFs and YouTube lectures (RAG with OpenAI + Qdrant).', url: 'https://github.com/karan5772/mytute' },
+    { title: 'MyTute AI', text: 'An AI tutor that answers questions from your own PDFs and YouTube lectures (RAG with OpenAI + Qdrant).', url: 'https://mytute.karanchoudhary.dev' },
     { title: 'QuizApp', text: 'A coding and MCQ quiz platform with analytics for students and educators.', url: 'https://github.com/karan5772/quizApp' },
-    { title: 'BKBIHE College Website', text: 'An institutional website with a Google Gemini-powered admission enquiry assistant.', url: 'https://bkbihe.vercel.app' },
-    { title: 'Repo Review', text: 'An LLM-powered code reviewer that gives actionable feedback on GitHub repositories.', url: 'https://github.com/karan5772/ai-revierer' },
+    { title: 'BKBIHE College Website', text: 'A 15+ page institutional website with an online admission enquiry form.', url: 'https://bkbihe.vercel.app' },
+    { title: 'Repo Review', text: 'An LLM-powered code reviewer that gives actionable feedback on GitHub repositories.', url: 'https://github.com/karan5772/ai-repo-reviewer' },
   ],
 
   faqs: [

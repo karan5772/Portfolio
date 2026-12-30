@@ -162,7 +162,7 @@ export const data = {
       image: "https://bkbietbasant.in/BASANT.png",
       imageAspect: "3024 / 1964",
       description:
-        "Production ticketing system for BKBIET's annual cultural festival. Three-part system: a ticket booking portal, an admin dashboard for inventory and sales, and a scanner app for real-time entry verification at the gate. Served 900+ users, processed over \u20b910 lakh in transactions, and scaled to 450+ requests per minute.",
+        "Production ticketing system for BKBIET's annual cultural festival. Three-part system: a ticket booking portal, an admin dashboard for inventory and sales, and a scanner app for real-time entry verification at the gate. Served 900+ users, handled \u20b94 lakh+ in transactions, and scaled to 450+ requests per minute.",
       tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
       categories: ["freelance"],
       liveUrl: "https://bkbietbasant.in",
@@ -173,8 +173,8 @@ export const data = {
       image: "https://bkbihe.vercel.app/og.png",
       imageAspect: "3024 / 1666",
       description:
-        "Complete institutional website covering 15+ pages: admissions, academics, faculty directory, infrastructure, research journal, and an AI-powered admission enquiry using Google Gemini.",
-      tags: ["React.js", "TypeScript", "Google Gemini", "Tailwind CSS"],
+        "Complete institutional website covering 15+ pages: admissions, academics, faculty directory, infrastructure, research journal, and an online admission enquiry form.",
+      tags: ["React.js", "TypeScript", "Tailwind CSS"],
       categories: ["freelance"],
       liveUrl: "https://bkbihe.vercel.app",
       repoUrl: null,
@@ -229,18 +229,19 @@ export const data = {
         "Clerk Auth",
       ],
       categories: ["ai", "fullstack"],
+      liveUrl: "https://mytute.karanchoudhary.dev",
       repoUrl: "https://github.com/karan5772/mytute",
     },
     {
       title: "Repo Review",
       image:
-        "https://raw.githubusercontent.com/karan5772/ai-revierer/refs/heads/main/Screenshot%202026-05-24%20at%204.00.02%E2%80%AFPM.png",
+        "https://raw.githubusercontent.com/karan5772/ai-repo-reviewer/refs/heads/main/Screenshot%202026-05-24%20at%204.00.02%E2%80%AFPM.png",
       imageAspect: "3024 / 1964",
       description:
         "AI-powered code review assistant that analyzes GitHub repositories using LLMs to provide actionable feedback, identify bugs, and visualize code quality metrics.",
       tags: ["React.js", "Node.js", "Express.js", "OpenAI SDK", "CodeMirror"],
       categories: ["ai"],
-      repoUrl: "https://github.com/karan5772/ai-revierer",
+      repoUrl: "https://github.com/karan5772/ai-repo-reviewer",
     },
     {
       title: "DSASnippets",
