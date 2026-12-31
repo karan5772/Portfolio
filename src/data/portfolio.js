@@ -72,7 +72,7 @@ export const data = {
         "https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png",
       imageAspect: "3024 / 1964",
       description:
-        "RAG-based AI tutor that answers questions from user PDFs and YouTube transcripts using OpenAI and Qdrant. Features per-user ephemeral collections with session-based isolation and auto-clear on exit. In offline tests on 40 held-out questions, smaller chunks and query rewriting raised the share of right passages found from 80% to 93%.",
+        "RAG-based AI tutor that answers questions from user PDFs and YouTube transcripts using OpenAI and Qdrant. Features per-user ephemeral collections with session-based isolation and auto-clear on exit.",
       tags: [
         "React.js",
         "Node.js",
