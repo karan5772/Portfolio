@@ -11,9 +11,9 @@ import Footer from '@/src/components/Footer'
 import JsonLd from '@/src/seo/JsonLd'
 import { portfolioSchema } from '@/src/seo/structuredData'
 
-const TITLE = 'Karan Kumar | Software Engineer'
+const TITLE = 'Karan Kumar | Applied AI & Full-Stack Developer'
 const DESCRIPTION =
-  'Freelance MERN Stack & Gen AI developer. Full-stack web apps, AI-powered tools, and REST APIs, from idea to deployment. Google Student Ambassador for Gemini, 3 internships, 5+ shipped projects.'
+  'Applied AI and full-stack developer. I build and ship RAG apps, AI voice and agents, plus the web apps around them. Open to full-time, contract and freelance work.'
 
 export const metadata = {
   title: TITLE,

@@ -1,9 +1,9 @@
 export const data = {
   name: "Karan Kumar",
-  title: "MERN Stack & Gen AI Developer",
+  title: "Applied AI & Full-Stack Developer",
   location: "India",
   summary:
-    "Freelance MERN Stack & Gen AI developer. I build full-stack web apps, AI-powered tools, and REST APIs, from idea to deployment. Shipped products with live payments, auth and AI, plus production systems for colleges and businesses, including a ticketing platform that handled 900+ users. B.Tech CSE graduate (9.1 CGPA), BKBIET Pilani, 2026.",
+    "Applied AI and full-stack developer. I build and ship AI products end to end, from retrieval and prompts to auth, payments and deployment, including a RAG tutor and an app with real-time AI voice. Also built a ticketing platform that handled 900+ users. B.Tech CSE graduate (9.1 CGPA), BKBIET Pilani, 2026.",
   profileImage: "/karan-kumar.jpg",
   email: "karankumar8239@gmail.com",
   phone: "+916350320901",
@@ -11,9 +11,8 @@ export const data = {
     "https://drive.google.com/file/d/1bQ72hZS1BKwvUG8EaOCIJu1IZX-QWBSQ/view?usp=sharing",
 
   roles: [
-    "MERN Stack Developer",
-    "Gen AI Engineer",
-    "Full Stack Developer",
+    "Applied AI Engineer",
+    "Full-Stack Developer",
     "Open Source Enthusiast",
   ],
 
@@ -57,23 +56,46 @@ export const data = {
 
   projects: [
     {
-      title: "Bookcairn",
-      image: "/projects/bookcairn-og.jpg",
-      imageAspect: "1200 / 630",
+      title: "Astro AI",
+      image: "https://astro.karanchoudhary.dev/og.png",
+      imageAspect: "2667 / 1715",
       description:
-        "A shelf for people who read tech books: rate a title out of five stars, tag it across 172 categories from compilers to engineering management, and keep a Want-to-read pile. Ships a 257-book catalogue resolved against Open Library, a \u2318K search palette over books, categories and readers, one-click shelving, a recommendation ranking sourced from a public meta-analysis of 36 engineering reading lists, public profile pages, per-URL SEO across every category and title, and an animated year-end recap exported to MP4 in the browser.",
-      tags: [
-        "Astro",
-        "Svelte 5",
-        "Cloudflare Workers",
-        "D1",
-        "Clerk",
-        "Dodo Payments",
-        "Tailwind 4",
-      ],
-      categories: ["fullstack"],
-      liveUrl: "https://peppered.karankumar8239.workers.dev",
+        "Vedic astrology platform powered by AI. Generates a full sidereal birth chart from your birth date, time, and location, then lets you ask anything by text or real-time voice, with answers grounded in your actual planetary positions.",
+      tags: ["Next.js", "OpenAI", "Voice AI", "Vedic Charts", "Real-time"],
+      categories: ["ai", "fullstack"],
+      liveUrl: "https://astro.karanchoudhary.dev",
       repoUrl: null,
+    },
+    {
+      title: "MyTute AI",
+      image:
+        "https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png",
+      imageAspect: "3024 / 1964",
+      description:
+        "RAG-based AI tutor that answers questions from user PDFs and YouTube transcripts using OpenAI and Qdrant. Features per-user ephemeral collections with session-based isolation and auto-clear on exit. In offline tests on 40 held-out questions, smaller chunks and query rewriting raised the share of right passages found from 80% to 93%.",
+      tags: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "OpenAI",
+        "LangChain",
+        "Qdrant DB",
+        "Clerk Auth",
+      ],
+      categories: ["ai", "fullstack"],
+      liveUrl: "https://mytute.karanchoudhary.dev",
+      repoUrl: "https://github.com/karan5772/mytute",
+    },
+    {
+      title: "Agentic CLI Dev Tool",
+      image:
+        "https://github.com/karan5772/codingAgent/blob/main/Screenshot%202025-12-08%20at%204.15.08%E2%80%AFPM.png?raw=true",
+      imageAspect: "2988 / 1536",
+      description:
+        "AI-powered CLI that acts as a developer agent, inspired by Cursor, using the start→plan→act→observe loop. Capable of autonomously generating full-stack apps from natural language.",
+      tags: ["Node.js", "JavaScript", "OpenAI"],
+      categories: ["ai"],
+      repoUrl: "https://github.com/karan5772/codingAgent",
     },
     {
       title: "LinkRevive",
@@ -95,14 +117,22 @@ export const data = {
       repoUrl: null,
     },
     {
-      title: "Astro AI",
-      image: "https://astro.karanchoudhary.dev/og.png",
-      imageAspect: "2667 / 1715",
+      title: "Bookcairn",
+      image: "/projects/bookcairn-og.jpg",
+      imageAspect: "1200 / 630",
       description:
-        "Vedic astrology platform powered by AI. Generates a full sidereal birth chart from your birth date, time, and location, then lets you ask anything by text or real-time voice, with answers grounded in your actual planetary positions.",
-      tags: ["Next.js", "OpenAI", "Voice AI", "Vedic Charts", "Real-time"],
-      categories: ["ai", "fullstack"],
-      liveUrl: "https://astro.karanchoudhary.dev",
+        "A shelf for people who read tech books: rate a title out of five stars, tag it across 172 categories from compilers to engineering management, and keep a Want-to-read pile. Ships a 257-book catalogue resolved against Open Library, a \u2318K search palette over books, categories and readers, one-click shelving, a recommendation ranking sourced from a public meta-analysis of 36 engineering reading lists, public profile pages, per-URL SEO across every category and title, and an animated year-end recap exported to MP4 in the browser.",
+      tags: [
+        "Astro",
+        "Svelte 5",
+        "Cloudflare Workers",
+        "D1",
+        "Clerk",
+        "Dodo Payments",
+        "Tailwind 4",
+      ],
+      categories: ["fullstack"],
+      liveUrl: "https://peppered.karankumar8239.workers.dev",
       repoUrl: null,
     },
     {
@@ -213,26 +243,6 @@ export const data = {
       repoUrl: null,
     },
     {
-      title: "MyTute AI",
-      image:
-        "https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png",
-      imageAspect: "3024 / 1964",
-      description:
-        "RAG-based AI tutor that answers questions from user PDFs and YouTube transcripts using OpenAI and Qdrant. Features per-user ephemeral collections with session-based isolation and auto-clear on exit.",
-      tags: [
-        "React.js",
-        "Node.js",
-        "Express.js",
-        "OpenAI",
-        "LangChain",
-        "Qdrant DB",
-        "Clerk Auth",
-      ],
-      categories: ["ai", "fullstack"],
-      liveUrl: "https://mytute.karanchoudhary.dev",
-      repoUrl: "https://github.com/karan5772/mytute",
-    },
-    {
       title: "Repo Review",
       image:
         "https://raw.githubusercontent.com/karan5772/ai-repo-reviewer/refs/heads/main/Screenshot%202026-05-24%20at%204.00.02%E2%80%AFPM.png",
@@ -263,17 +273,6 @@ export const data = {
       tags: ["React.js", "Node.js", "Express.js", "MongoDB"],
       categories: ["freelance", "fullstack"],
       repoUrl: "https://github.com/karan5772/quizApp",
-    },
-    {
-      title: "Agentic CLI Dev Tool",
-      image:
-        "https://github.com/karan5772/codingAgent/blob/main/Screenshot%202025-12-08%20at%204.15.08%E2%80%AFPM.png?raw=true",
-      imageAspect: "2988 / 1536",
-      description:
-        "AI-powered CLI that acts as a developer agent, inspired by Cursor, using the start→plan→act→observe loop. Capable of autonomously generating full-stack apps from natural language.",
-      tags: ["Node.js", "JavaScript", "OpenAI"],
-      categories: ["ai"],
-      repoUrl: "https://github.com/karan5772/codingAgent",
     },
     {
       title: "College Grievance Portal",

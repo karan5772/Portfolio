@@ -19,13 +19,13 @@ export default function Hero() {
             </h1>
 
             <p style={{ fontSize: "1.125rem", fontWeight: 600, color: "var(--body)", marginBottom: "1.25rem" }}>
-              Software engineer, MERN stack and generative AI
+              Applied AI and full-stack developer
             </p>
 
             <p className="lead" style={{ maxWidth: "52ch", marginBottom: "2rem" }}>
-              I build web apps and AI tools for startups, colleges and local businesses, from the first
-              screen to deployment. Recent work includes a ticketing system for a college festival,
-              GST invoicing for Indian freelancers, and an AI tutor that answers from your own notes.
+              I build AI products and take them from idea to deployment. Recent work includes an
+              astrology app with real-time AI voice, a tutor that answers from your own notes, and a
+              coding agent for the command line. I also build web apps for startups, colleges and local businesses.
             </p>
 
             <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", marginBottom: "1.75rem" }}>

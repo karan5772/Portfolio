@@ -1,8 +1,8 @@
 import { BrandSvg, TECH_LOGOS } from '../lib/brandIcons'
 
 const SERVICES = [
+  'AI features: RAG pipelines, voice, agents and LLM integrations',
   'Full-stack web apps with React, Node.js and TypeScript',
-  'AI features: OpenAI, LangChain and RAG pipelines',
   'REST APIs and backend systems',
   'MVPs, from first commit to deployment',
 ]
@@ -16,8 +16,8 @@ export default function About() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap: '4rem' }}>
           <div>
             <p className="lead" style={{ marginBottom: '1.25rem' }}>
-              I'm a freelance <strong style={{ color: 'var(--ink)' }}>MERN stack and generative AI developer</strong>.
-              I build full-stack web apps, AI-powered tools and REST APIs, and I take them from idea to deployment.
+              I'm an <strong style={{ color: 'var(--ink)' }}>applied AI and full-stack developer</strong>.
+              I build AI products and the web apps, APIs and payments around them. I work freelance and I'm open to full-time roles.
               I graduated in Computer Engineering from BKBIET Pilani in 2026.
             </p>
             <p className="lead" style={{ marginBottom: '1.5rem' }}>
